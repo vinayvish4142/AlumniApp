@@ -1,0 +1,18 @@
+<h1 style="text-align: center;">{{responseMsg}}</h1>
+<div class="divcontainer">
+  <h1>Register Form</h1>
+  <form [formGroup]="regForm" (ngSubmit)="registration()">
+    <input type="text" class="txt" formControlName="userName" placeholder="User Name"/><br>
+    <input type="text" class="txt" formControlName="name" placeholder="Name"/><br>
+    <input type="text" class="txt" formControlName="phone" placeholder="Phone"/><br>
+    <input type="text" class="txt" formControlName="email" placeholder="Email"/><br>
+    <input type="password" class="txt" formControlName="password" placeholder="Password"/><br>
+    <input type="password" class="txt" formControlName="confirmpassword" placeholder="Confirm Password"/><br>
+    <input id="login" type="submit" value="Register"/><br>    
+    <p>Already have an account?</p>&nbsp;
+    <a class="links" href="/login">Login</a>
+  </form>
+</div>
+
+
+ 

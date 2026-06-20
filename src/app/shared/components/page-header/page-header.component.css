@@ -1,0 +1,89 @@
+mat-toolbar {
+  background-color: #3c8dbc;
+  height: 45px;
+
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  button {
+    margin-left: 0.2rem;
+  }
+
+  #btn {
+    background-color: aqua;
+    border-radius: 25px;
+    height: 30px;
+    width: 100px;
+  }
+
+  #btnlgt {
+    background-color: orangered;
+    color: white;
+    border-radius: 25px;
+    height: 30px;
+    /* width: 100px; */
+  }
+}
+
+.user-header {
+  background-color: #3c8dbc;
+  padding: 10px;
+  border-radius: 4px 4px 0 0;
+}
+
+::ng-deep .mat-mdc-menu-content {
+  margin: 0px !important;
+  padding: 0px !important;
+  outline: 1px solid #ccc !important;
+  background-color: rgb(185, 228, 250) !important;
+  width: 280px !important;
+  /* height: 230px; */
+}
+
+::ng-deep .mat-mdc-menu-content button:hover {
+  background-color: rgb(251, 253, 254) !important;
+}
+
+/* .btnContent{
+    margin-top: 40px;
+  }
+   */
+.user-info {
+  display: flex;
+  align-items: center;
+}
+
+.user-info p {
+
+  text-align: center;
+  /* Centers the text horizontally */
+  word-wrap: break-word;
+  /* Ensures long words break to the next line */
+  word-break: break-word;
+  /* Alternative for breaking long words */
+  max-width: 400px;
+  /* Optional: Set a max width for better control */
+  margin: 0 auto;
+  /* Centers the content block */
+  font-size: 18px;
+  /* Adjust font size */
+  line-height: 1.5;
+  /* Adjust line height for readability */
+  color: #333;
+  /* Optional: Text color */
+}
+
+
+.user-image {
+  border-radius: 50%;
+}
+
+.user-text {
+  color: white;
+  margin: 0 0 10px;
+}
+
+.footer {
+  margin-top: 10px;
+}

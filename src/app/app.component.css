@@ -1,0 +1,54 @@
+:host{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    z-index: 1;
+}
+ mat-sidenav-container{
+    flex-grow: 2;
+    background-color: #92b0e7;
+ }
+ 
+ mat-sidenav{
+    width: 200px;
+    border-radius: 0;
+ }
+
+ .full-width-header {
+   width: 98%; 
+   margin-left: 10px; 
+   text-align: start;
+   margin-top: 5px; 
+   border-radius: 5px;
+   height: 45px;
+   background-color: rgb(246, 244, 244);
+   color: black;
+ }
+ h1 {
+   margin: 0; /* Removes default margin from h1 */
+   font-size: 1.5rem; /* Adjusts font size if needed */
+   flex-grow: 1; /* Ensures h1 takes up available space */
+ }
+
+ .icn{
+   display: flex;
+   justify-content: flex-end;
+   text-align: end;
+   margin-right: 20px;
+   margin-top: 10px;
+ }
+ .end-side-icon {
+   font-size: 24px; 
+   color: black;
+   margin-right: 8px;
+
+ }
+ 
+ .icn p {
+   margin: 0; /* Removes default paragraph margin */
+   font-size: 16px;  
+   color: black;
+   font-family: Arial, Helvetica, sans-serif;
+   margin-top: 4px;
+ }
+  

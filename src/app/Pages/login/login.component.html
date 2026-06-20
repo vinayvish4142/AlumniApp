@@ -1,0 +1,29 @@
+<div class="divcontainer">
+  <h1>Login Form</h1>
+  <form [formGroup]="loginForm" (ngSubmit)="login()">
+    <input type="text" class="txt" formControlName="userName" placeholder="User Name"/>
+    <div *ngIf="UserName.invalid && (UserName.dirty || UserName.touched)">
+      <small *ngIf="UserName.errors?.['required']">Username is required.</small>
+    </div><br>
+    <input type="text" class="txt"  formControlName="password" placeholder="Password"/>
+    <div *ngIf="Password.invalid && (Password.dirty || Password.touched)">
+      <small *ngIf="Password.errors?.['required']">Password is required.</small>
+      <small *ngIf="Password.errors?.['minlength']">
+        Password must be at least 8 characters long.
+      </small>
+      <small *ngIf="Password.errors?.['maxlength']">
+        Password must not exceed 15 characters.
+      </small>
+    </div><br>
+    <div class="chdiv">
+      <input type="checkbox" name="verify"/>
+      <p>Remember me</p>
+    </div>
+    <a class="links" style="margin-left: 60px;" href="#">Forgot Password?</a><br>
+    <input id="login" type="submit" value="Login" [disabled]="loginForm.invalid" /><br>    
+    <p>Don't have an account?</p>&nbsp;
+    <a class="links" href="/register">Register</a>
+    <div *ngIf="responseMsg" class="error">{{ responseMsg }}</div>
+  </form>
+</div>
+ 

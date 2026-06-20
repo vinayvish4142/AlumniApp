@@ -1,0 +1,46 @@
+<mat-toolbar class="_header">
+  <span>DPS</span>
+  <button mat-icon-button (click)="menuClicked.emit()">
+    <mat-icon>menu</mat-icon>
+  </button>
+  <span class="spacer"></span>
+  <div class="user-info">
+    <button mat-icon-button [matMenuTriggerFor]="userMenu">
+      <mat-icon>account_circle</mat-icon>
+      <span class="name">{{ _userName }}</span>
+    </button>
+  </div>
+</mat-toolbar>
+
+<!-- Dropdown Menu -->
+<mat-menu style="padding: 0px;" #userMenu="matMenu">
+  <div class="user-header">
+    <div class="user-info">
+      <img
+        id="imgLoggedInUser2"
+        src="https://portal.dpsbopal-ahd.edu.in/CSMSBopal/Images/StudentImage/noImage.png" width="50" height="50"
+        class="user-image"
+        alt="User Image"
+      />
+      <p>
+        <span class="user-text">{{_userName}} jsdksajhdkashdkjsai</span>
+      </p>
+      
+    </div>
+  </div>
+  
+  <div class="btnContent">
+    <button mat-menu-item style="color: #000;">
+      <mat-icon style="color: #000;">lock</mat-icon>
+      <span>Change Password</span>
+    </button>
+    <button mat-menu-item (click)="logout()" style="color: #000;">
+      <mat-icon style="color: #000;">logout</mat-icon>
+      <span>Logout</span>
+    </button>
+  </div>
+ <div class="footer"> 
+  <small style="color: #000; text-align: center; margin-left: 15px; margin-bottom: 5px;">Last Login: <b style="color: #000;">Dec 30 2024 8:29PM</b></small>
+ </div>
+</mat-menu>
+

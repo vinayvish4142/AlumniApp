@@ -1,0 +1,19 @@
+<page-header (menuClicked)="sideNav?.toggle()" *ngIf="isLoggedIn"></page-header>
+<main>
+  <mat-sidenav-container>
+    <mat-sidenav mode="side" #sideNav opened class="mat-elevation-z6" *ngIf="isLoggedIn">
+      <side-menu *ngIf="isLoggedIn"></side-menu>
+    </mat-sidenav>
+    <mat-sidenav-content>
+      <div class="icn" *ngIf="isDashboard">
+        <mat-icon class="end-side-icon">apps</mat-icon>
+        <p>{{rootName}} -> {{pageName}}</p>
+      </div>
+      <mat-toolbar class="full-width-header" *ngIf="isDashboard">
+        <h1>{{pageName}}</h1>
+      </mat-toolbar>
+      <router-outlet></router-outlet>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+</main>
+<page-footer *ngIf="isLoggedIn"></page-footer>

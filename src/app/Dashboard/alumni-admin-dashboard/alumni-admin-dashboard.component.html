@@ -1,0 +1,31 @@
+  <div class="main-content">
+    <div class="header">
+      <h1>Alumni Dashboard</h1>
+    </div>
+    <div class="dashboard-cards">
+      <div class="card1">
+            <mat-icon>library_books</mat-icon>
+            <h3>Registration Alumni</h3>
+            <p>1500</p>
+      </div>
+      <div class="card2">
+        <mat-icon>help</mat-icon>
+        <h3>Alumni Request</h3>
+        <p>$25,000</p>
+      </div>
+      <div class="card3">
+        <mat-icon>insert_chart</mat-icon>
+        <div class="login-status">
+            
+            <label for="login-scale">Alumni Login Status:</label>
+            <input type="range" id="login-scale" min="0" max="100" (ngModel)="scaleValue" (input)="updateStatus()" class="scale-bar">
+            <span>{{ statusText }}</span>
+          </div>
+      </div>
+      <div class="car4">
+        <mat-icon>message</mat-icon>
+        <h3>Messages</h3>
+        <p>$35.000</p>
+      </div>
+    </div>
+  </div>

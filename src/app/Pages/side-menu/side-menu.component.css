@@ -1,0 +1,182 @@
+ 
+::ng-deep .mat-drawer-inner-container {
+  background-color: #222d32;
+}
+
+.custom-list mat-list-item {
+    display: flex;
+    align-items: center;  
+    position: relative;  
+    height: 45px; 
+    
+  }
+  
+  .custom-list mat-icon {
+    position: relative;
+    top: 5px;
+    margin-right: 10px; 
+    font-size: 24px; 
+    color: #b8c7ce; 
+  }
+  
+   mat-list-item:hover {
+    background-color: #323437;  
+    border-left: 1px solid #3c8dbc;
+  }
+  
+  mat-list-item:active{
+    background-color: #92b0e7;  
+    
+  }   
+/* Modal Background */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+/* Modal Content */
+.modal {
+  position: fixed;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+  background: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1001;
+  width: 90%;
+  max-width: 900px;
+  opacity: 0;
+  animation: slideDown 0.5s ease forwards;
+  height: auto;
+}
+
+/* Modal Header */
+.modal-header {
+  background: #3c8dbc;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: start;  /* Center the title */
+  padding: 0 20px;          /* Add padding if needed */
+  font-size: 16px;
+  color: white;    
+  font-family: Arial, Helvetica, sans-serif;         /* Change text color to white */
+}
+
+/* Modal Title (h3) */
+.modal-title {
+  margin: 0;
+  text-align: center;  
+  white-space: nowrap;    /* Ensure title is centered within the header */
+}
+
+/* Modal Body */
+.modal-body {
+  padding: 15px 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: black;
+  height: 300px;
+}
+
+
+/* Modal Footer */
+.modal-footer {
+  margin-top: 15px;
+  text-align: right;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.custom-modal-footer button {
+  padding: 5px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.modal-footer button:hover {
+  background: #0056b3;
+}
+
+/* Modal Open State */
+.modal-overlay.open {
+  display: block;
+}
+.custom-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #555;
+  margin-left: 70%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 10px;
+}
+
+.grid-item {
+  background-color: #00c0ef;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.grid-item:hover {
+  background-color: black;
+  border-bottom: 3px solid green;
+}
+/* Animation */
+@keyframes slideDown {
+  0% {
+    transform: translateX(-50%) translateY(-150%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(-50%) translateY(0%);
+    opacity: 1;
+  }
+  
+}
+
+.search-bar{
+  margin-top: 10px;
+  border-radius: 5px;
+}
+.input-group-btn{
+position: relative;
+font-size: 0;
+white-space: nowrap;
+}
+
+.input-group{
+  margin-top: 10px;
+  margin-left: 15px;
+}
+.input-group input{
+  border-radius: 5px;
+  height: 25px;
+  text-indent: 10px;
+}

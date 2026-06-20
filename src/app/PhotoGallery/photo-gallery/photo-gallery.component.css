@@ -1,0 +1,16 @@
+:host{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    z-index: 1;
+}
+ mat-sidenav-container{
+    flex-grow: 2;
+    background-color: #92b0e7;
+ }
+ 
+ mat-sidenav{
+    width: 200px;
+    border-radius: 0;
+ }
+ 

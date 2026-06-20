@@ -1,0 +1,51 @@
+<div class="input-group">
+  <input id="txtMenuSearch" type="text" class="form-control" placeholder="Search..." (ngModel)="searchQuery"
+    (keyup.enter)="onSearch()" autocomplete="off" />
+  <span class="input-group-btn">
+    <i class="fa fa-search"></i>
+  </span>
+</div>
+
+
+<mat-list role="list" class="custom-list">
+  <!-- Dynamic List Items -->
+  <mat-list-item role="listitem" *ngFor="let option of sideNavContent" (click)="openModal(option)">
+    <mat-icon mat-list-icon>{{ option.icon }}</mat-icon>
+    {{ option.title | titlecase }}
+  </mat-list-item>
+
+  <!-- Logout Option -->
+  <mat-list-item role="listitem" (click)="logout()">
+    <mat-icon mat-list-icon>logout</mat-icon>
+    Logout
+  </mat-list-item>
+</mat-list>
+
+<!-- Modal Template -->
+<div id="modalOverlay" class="modal-overlay" [ngClass]="{ open: isModalOpen }">
+  <div class="modal">
+    <div class="modal-header">
+      <i class="fa fa-search"></i>&nbsp;
+      <h4 class="modal-title">{{ modalTitle }}</h4>
+      <button style="margin-left: 81%;" type="button" class="custom-close" (click)="closeModal()">
+        &times;
+      </button>
+    </div>
+    <div class="modal-body">
+      <div class="breadcrumb">
+        <i class="fa fa-dashboard" style="margin-top: 5px;font-size: 18px;"></i>
+        <span class="separator">&gt;</span>
+        <span class="content">{{ breadcrumbContent }}</span>
+      </div>
+      <div class="grid-container">
+        <button class="grid-item" *ngFor="let item of gridItems">
+          <hr />
+          <h3>{{ item }}</h3>
+        </button>
+      </div>
+    </div>
+    <div class="custom-modal-footer">
+      <button type="button" class="btn" (click)="closeModal()">Close</button>
+    </div>
+  </div>
+</div>
